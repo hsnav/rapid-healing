@@ -3,8 +3,9 @@
 The chatbot built into `v8/index.html` (Rapid Healing Physiotherapy Centre,
 A-3/225, Sector 7, Rohini, Delhi 110085). Clinic hours used everywhere:
 **9:00 AM – 9:00 PM, every day**. Phones: +91 93543 73641, +91 75035 54194.
-First appointment free. No prices are shown anywhere — pricing questions get
-an honest "first appointment free, clinic confirms charges after assessment"
+First appointment is 50% off. No prices are shown anywhere — pricing questions
+get an honest "first appointment 50% off, clinic confirms final charges after
+assessment"
 answer with call/WhatsApp buttons.
 
 ---
