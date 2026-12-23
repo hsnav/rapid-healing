@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rapid-healing-contents-projects-58fe28bf.vercel.app/sitemap.xml
+Sitemap: https://hsnav.github.io/rapid-healing/sitemap.xml
